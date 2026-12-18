@@ -1,0 +1,373 @@
+/* fonts */
+@font-face {
+	font-family: Staatliches;
+	src: url("Fonts/Staatliches/Staatliches-Regular.ttf");
+}
+
+@font-face {
+	font-family: Barlow;
+	src: url("Fonts/Barlow/Barlow-Medium.ttf");
+}
+
+                                                                           /* STYLING FOR ALL PAGES */
+/* general */
+body {
+    background-color: #131314;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    color: white;
+    font-family: "Staatliches", sans-serif;
+}
+
+p {
+    color: white;
+    font-family: "Barlow", sans-serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px 10px 20px;
+    font-family: "Staatliches", sans-serif;
+    background-color: #0f0f0f;
+}
+
+header h1 {
+    color: white;
+    margin: 0px;
+    position: relative;
+    top: -3px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header h1 img {
+    position: relative;
+    top: 4px;
+    margin-right: 15px;
+}
+
+/* navigation */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-size: 20px;
+}
+
+nav a:hover {
+    color: #acacac;
+}
+
+                                                                                /* HOME PAGE */
+/* announcement banner */
+#announcement {
+    background-image: url("Images/texture.png");
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+#announcement-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    max-width: 450px;
+    color: white;
+    font-size: 25px;
+    font-family: "Staatliches", sans-serif;
+}
+
+#announcement-text h2 {
+    color: white;
+    margin: 20px auto;
+}
+
+
+#orderhere {
+    background-color: #3d3d3d;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    font-size: 28px;
+}
+
+#orderhere p {
+    margin: 0;
+    font-family: "Staatliches", sans-serif;
+}
+
+#orderhere:hover {
+    background-color: #5a5a5a;
+}
+
+
+#streaming {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+/* about and announcements */
+main {
+    display: flex;
+    gap: 40px;
+    padding: 30px;
+    color: white;
+    max-width: 1150px;   
+    margin: 0 auto;    
+}
+
+#about {
+    flex: 1;
+}
+
+#about h2 {
+    font-family: "Staatliches", sans-serif;
+    margin-top: 5px;
+    margin-bottom: -3px;
+    font-size: 40px;
+}
+
+#about p {
+    font-family: "Barlow", sans-serif;
+     line-height: 1.5;
+}
+
+#newsblock {
+    width: 300px;
+    flex-shrink: 0;
+    background-color: #3d3d3d;
+    padding: 15px 20px;
+}
+
+#newsblock h2 {
+    font-family: "Staatliches", sans-serif;
+    margin-top: 6px;
+    margin-bottom: 9px;
+    font-size: 40px;
+}
+
+#newsblock h3 {
+    font-family: "Staatliches", sans-serif;
+    font-size: 24px;
+    margin-top: 10px; 
+    margin-bottom: 4px;
+}
+
+#newsblock p {
+    font-family: "Barlow", sans-serif;
+    font-size: 15px;
+    margin-top: 0px;
+}
+
+.news {
+    border-top: 1px solid white;  
+    padding-top: 4px;
+    padding: 10px 0;  
+}
+
+/* newsletter */
+#newsletter {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px 40px 30px;
+    text-align: center;
+    color: white;
+}
+
+#newsletter h2 {
+    font-family: "Staatliches", sans-serif;
+    font-size: 30px;
+    margin-bottom: 9px;
+}
+
+#newsletter form {
+    text-align: center;
+}
+
+#newsletter label {
+    color: white;
+    font-family: "Barlow", sans-serif;
+}
+
+#newsletter input {
+    background-color: #3d3d3d;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 12px;
+    margin-left: 5px;
+    font-family: "Barlow", sans-serif;
+}
+
+
+                                                                                /* ALBUM PAGE */
+
+/* banner with album title */
+#album-banner {
+    background-image: url("Images/vertebrae.png");
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    text-align: center;
+}
+
+#album-banner h2 {
+    font-family: "Staatliches", sans-serif;
+    font-size: 150px;
+    color: white;
+    margin: 0;
+}
+
+/* album content */
+#album-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+#album-content h2 {
+    font-family: "Staatliches", sans-serif;
+    font-size: 50px;
+    margin: 0px;
+}
+
+#album-layout {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+#album-layout ol {
+    width: 400px;
+    text-align: left;
+    font-family: "Staatliches", sans-serif;
+    font-size: 30px;
+    line-height: 1.8;
+    margin: 10px 0px 20px;
+}
+
+#album-layout img {
+    position: relative;
+    top: -20px;
+}
+
+#order-bottom {
+    width: 100px;
+    margin: auto;
+    background-color: #3d3d3d;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 25px;
+    text-align: center;
+    font-family: "Staatliches", sans-serif;
+    font-size: 18px;
+}
+
+#order-bottom p {
+    margin: 0;
+}
+
+#order-bottom:hover {
+    background-color: #5a5a5a;
+}
+
+/* vinyl record */
+#vinyl img {
+    animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+                                                                                /* MERCH PAGE */
+#merch-title {
+    font-family: "Staatliches", sans-serif;
+    font-size: 60px;
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#merch {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.product {
+    width: 280px;
+    text-align: center;
+    color: white;
+}
+
+.product h2 {
+    font-family: "Staatliches", sans-serif;
+    font-size: 24px;
+    margin: 10px 0 5px 0;
+}
+
+.product p {
+    font-family: "Barlow", sans-serif;
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+/* buttons */
+button {
+    background-color: #3d3d3d;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 25px;
+    font-family: "Staatliches", sans-serif;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a5a5a;
+}
+
+                                                                                /* FOOTER FOR ALL PAGES */
+
+footer {
+    background-color: #0f0f0f;
+    padding: 10px 0;
+    text-align: center;
+}
+
+footer p {
+    color: #6b6b6b;
+    font-family: "Barlow", sans-serif;
+    font-size: 12px;
+}
